@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "mytier",
+  "version": "1.0.0",
+  "name": "My Tier Tag",
+  "description": "Pick a PvP tier to show beside your own name (only you see it).",
+  "environment": "client",
+  "entrypoints": { "modmenu": ["com.example.mytier.ModMenuHook"] },
+  "mixins": ["mytier.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.4", "minecraft": "1.21.11", "fabric-api": "*" },
+  "recommends": { "modmenu": "*" }
+}
