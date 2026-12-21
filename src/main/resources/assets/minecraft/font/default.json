@@ -1,0 +1,76 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/vanilla.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue901"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/sword.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue902"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/axe.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue903"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/pot.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue904"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/nethop.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue905"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/smp.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue906"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/uhc.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue907"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "mytier:icons/mace.png",
+   "ascent": 8,
+   "height": 8,
+   "chars": [
+    "\ue908"
+   ]
+  }
+ ]
+}
